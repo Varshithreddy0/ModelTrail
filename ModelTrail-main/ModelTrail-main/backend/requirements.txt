@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pandas
+numpy
+scikit-learn
+joblib
+pydantic
+pydantic-settings
+python-multipart
+pyarrow
+pytest
+mlflow==3.15.1

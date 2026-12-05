@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0B1020;
+  --surface: #111827;
+  --surface-elevated: #151D2E;
+  --border: #263248;
+  --primary: #6366F1;
+  --secondary: #06B6D4;
+  --success: #22C55E;
+  --warning: #F59E0B;
+  --error: #EF4444;
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+}
+
+body {
+  color: var(--text-primary);
+  background-color: var(--background);
+  background-image: 
+    radial-gradient(circle at top left, rgba(99, 102, 241, 0.08), transparent 40%),
+    radial-gradient(circle at bottom right, rgba(6, 182, 212, 0.05), transparent 40%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
